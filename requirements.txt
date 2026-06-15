@@ -1,0 +1,20 @@
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.10.3
+pypdf==3.17.4
+
+# LLM
+ollama==0.1.9
+
+# Data Processing (избегаем компиляции)
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.66.1
+json5==0.9.14
+tenacity==8.2.3
+
+# Text Processing (легкие версии без компиляции)
+langdetect>=1.0.9
